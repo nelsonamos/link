@@ -1,0 +1,38 @@
+name: link
+description: "matching ride"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^5.0.0
+  flutter_native_splash: ^2.3.5
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo1.png"
+
+flutter_native_splash:
+  color: "#1E88E5"
+  image: assets/logo1.png
+  branding: assets/branding.png
+  android: true
+  ios: true
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo1.png
+    - assets/
